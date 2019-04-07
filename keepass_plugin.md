@@ -1,7 +1,7 @@
 # Keepass Plugin
 Plugin was written for Keepass 2.32. It's work on 2.41.
 
-The plugin works only on Windows version. There's no solution for Linux at this moment but if you are welcome if you are developper ;-)
+The plugin works only on Windows version. There's no solution for Linux at this moment but you are welcome if you are developper ;-)
 
 ## Installation
 Arduino IDE is used "as a driver" so you need it to use the plugin. *(it's not necessary for use the device, only to configure it)*
