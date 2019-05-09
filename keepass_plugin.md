@@ -11,7 +11,7 @@ Arduino IDE is used "as a driver" so you need it to use the plugin. *(it's not n
 * Restart KeePass in order to load the new plugin.
 
 ## Plugin usage
-After the device is unlocked you can read all stored entries from the stick to Keepass by clicking Tools ==> ReadFromStick
+After the device is unlocked *(Default Pin is 0000)* you can read all stored entries from the stick to Keepass by clicking Tools ==> ReadFromStick
 
 ![Keepass Menu](Common/Pictures/KeepassMenu.png?raw=true)
 
